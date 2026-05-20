@@ -1,0 +1,1 @@
+in plaats van criterium 1 criterium 2 heb ik de naam van criterium gebruikt in de mappen structuur
